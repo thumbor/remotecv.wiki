@@ -1,4 +1,6 @@
-Integrating remotecv into your app is as easy as opening a TCP socket using ZeroMQ. ZeroMQ usage is beyond the scope of this docs, but below you can see a python program using pyzmq that works with remotecv (using tornado's IOLOOP).
+Integrating remotecv into your app is as easy as opening a TCP socket using ZeroMQ.
+
+ZeroMQ usage is beyond the scope of this docs, but below you can see a python program using pyzmq that works with remotecv.
 
     ctx = zmq.Context()
     socket = ctx.socket(zmq.REQ)
