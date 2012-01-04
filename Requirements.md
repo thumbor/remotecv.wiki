@@ -2,7 +2,7 @@ remotecv depends on a number of C/C++ libraries as well as some python packages.
 
 The python packages will be installed with remotecv when you install it (via PIP).
 
-Before installing it, you should make sure the C/C++ dependencies have been satisfied.
+Before installing it, you should make sure the C/C++ dependencies have been satisfied. After satisfying these dependencies, head to the [[Install]] page.
 
 ## C/C++ Dependencies
 
