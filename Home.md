@@ -1,4 +1,4 @@
-# remotecv - Remote OpenCV TCP Execution
+# remotecv - Remote OpenCV
 
 remotecv is a TCP server that outsources the execution of OpenCV actions to different processes.
 
