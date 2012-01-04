@@ -5,10 +5,10 @@ Integrating remotecv into your app is as easy as opening a TCP socket using Zero
     socket.connect('tcp://127.0.0.1:13337')
 
     socket.send(bson.dumps({
-            'type': self.detection_type,
-            'size': engine.size,
-            'mode': engine.get_image_mode(),
-            'image': image
+            'type': 'face',
+            'size': (300, 200),
+            'mode': 'RGB',
+            'image': open('some-image.jpg').read()
         })
     )
 
