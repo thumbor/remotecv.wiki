@@ -4,3 +4,8 @@ Running remotecv is as easy as typing:
 
     remotecv
 
+You can specify bind address (IP), port and log level.
+
+For more info type:
+
+    remotecv --help
