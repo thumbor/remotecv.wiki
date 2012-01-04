@@ -13,7 +13,6 @@ In order to unleash the full power of remotecv, OpenCV should be installed with 
 * [[Usage]]
 * [[Requirements]] and [[Installing]]
 * [[Integration]]
-* [[Scaling]]
 * [[Logging]]
 * [[Release Notes]]
 * [[Licensing]]
