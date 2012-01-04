@@ -22,3 +22,5 @@ ZeroMQ usage is beyond the scope of this docs, but below you can see a python pr
             print top
             print width
             print height
+
+remotecv uses BSON (http://pypi.python.org/pypi/bson) for object serialization. Since we send the images bytes, JSON was not a viable option.
