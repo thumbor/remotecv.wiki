@@ -1,3 +1,5 @@
+## This page is here for historical reasons. Please check github releases instead.
+
 ## Stable Releases
 
 * **remotecv** - 0.2.0 - [[http://pypi.python.org/pypi/remotecv/0.2.0]] (STABLE)
