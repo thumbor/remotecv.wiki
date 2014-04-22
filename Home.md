@@ -2,7 +2,7 @@
 
 remotecv is a queued mechanism to run OpenCV computations and store them for later usage.
 
-Currently, Thumbor (https://github.com/globocom/thumbor/wiki) uses remotecv to outsource facial or feature detection, but nothing stops you from integrating it into your product.
+Currently, Thumbor (https://github.com/thumbor/thumbor/wiki) uses remotecv to outsource facial or feature detection, but nothing stops you from integrating it into your product.
 
 remotecv supports both [PyRes](https://github.com/binarydud/pyres) and [Celery](http://www.celeryproject.org/) for queueing back-end.
 
