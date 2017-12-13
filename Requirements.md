@@ -8,4 +8,4 @@ Before installing it, you should make sure the C/C++ dependencies have been sati
 
 Quite obviously, remotecv depends on the OpenCV library. Instructions on how to install it can be found in the  Install Guide Page(http://opencv.willowgarage.com/wiki/InstallGuide).
 
-In order to unleash remotecv true power, though, you should use OpenCV with it's sidekick ThreadingBuildingBlocks (TBB). TBB install is beyond the scope of this document, but it's documentation can be found at http://threadingbuildingblocks.org/documentation.
+In order to unleash the true power of remotecv, though, you should use OpenCV with its sidekick ThreadingBuildingBlocks (TBB). TBB install is beyond the scope of this document, but its documentation can be found at http://threadingbuildingblocks.org/documentation.
